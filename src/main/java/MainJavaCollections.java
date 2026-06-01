@@ -9,6 +9,14 @@ public class MainJavaCollections {
         list.add(true);
         System.out.println(list);
 
+        ArrayList<String> list1 = new ArrayList<>();
+        list1.add("money");
+        list1.add("happy");
+        list1.add("Hi");
+        list1.add("bye");
+        System.out.println(list1);
+
+
 
     }
 }
